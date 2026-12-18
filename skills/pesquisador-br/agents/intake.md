@@ -16,6 +16,8 @@ Sempre na primeira interação ou quando o usuário muda de tema/projeto.
 - Sociologia | História | Filosofia | Antropologia
 - Outra? Me diz qual."
 
+Se a área for **Economia** (60400007), carregue também `references/revistas/economia.md`, `references/metodologia/econometria-aplicada.md` e `references/plataformas/dados-economicos-br.md`, e pergunte se a pergunta de pesquisa é descritiva, associativa ou causal.
+
 ### 2. Tipo de trabalho
 "Que tipo de trabalho você está produzindo?
 - TCC (graduação)

@@ -183,6 +183,7 @@ LaTeX em `templates/latex/`:
 - `periodicos-capes.md` — Acesso CAFe + bases indexadas
 - `bdtd.md` — Biblioteca Digital de Teses
 - `sucupira.md` — Programas, conceitos, Qualis
+- `dados-economicos-br.md` — IBGE/SIDRA, Ipeadata, BCB, RAIS/CAGED, SIOP, Tesouro Transparente, Tesouro Gerencial, INEP, Matriz OCC
 - `cnpq-cv-grupos.md` — Diretório de Grupos + bolsas
 
 ### `references/metodologia/`
@@ -191,6 +192,7 @@ LaTeX em `templates/latex/`:
 - `prisma-pt.md` — PRISMA traduzido
 - `analise-conteudo-bardin.md` — Pré-análise, exploração, tratamento
 - `revisao-integrativa-botelho.md`
+- `econometria-aplicada.md` — Escolha de método em Economia Aplicada (painel, DiD, controle sintético, RDD, VI, séries temporais, DEA/SFA), deflacionamento, software
 
 ### `references/revistas/`
 Revistas Qualis A por área:
@@ -198,6 +200,7 @@ Revistas Qualis A por área:
 - `educacao.md` — RBE, Cadernos de Pesquisa, Educação & Sociedade
 - `saude-coletiva.md` — CSP, RSP, C&SC, ABRASCO
 - `administracao.md` — RAE, RAC, RAUSP, BAR
+- `economia.md` — RBE, EconomiA, PPE, Estudos Econômicos, Economia Aplicada, Nova Economia, ANPEC, códigos JEL
 - `engenharias.md` — Pesquisa Operacional, Gestão & Produção
 - `direito.md` — Direito GV, RDP, CONPEDI
 - `letras-linguistica.md`, `psicologia.md`, `servico-social.md`...

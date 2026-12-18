@@ -6,6 +6,16 @@ O formato segue [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/), e o
 
 ---
 
+## [Não lançado]
+
+### ✨ Adicionado
+
+- **Economia (CAPES 60400007)**: `references/revistas/economia.md` com revistas da área (RBE, EconomiA, PPE, Estudos Econômicos, Economia Aplicada, Nova Economia e outras), eventos (ANPEC, ABER) e códigos JEL.
+- **Métodos de Economia Aplicada**: `references/metodologia/econometria-aplicada.md` (painel, DiD, controle sintético, RDD, VI, séries temporais, DEA/SFA, deflacionamento, software).
+- **Bases de dados econômicos e orçamentários**: `references/plataformas/dados-economicos-br.md` (IBGE/SIDRA, Ipeadata, BCB, RAIS/CAGED, SIOP, Tesouro Transparente, Tesouro Gerencial, Portal da Transparência, INEP, Matriz OCC).
+
+---
+
 ## [0.1.0] — 2026-04-25
 
 Primeira versão pública. Plugin Claude Code com **4 skills**, **12 agentes**, **14 templates**, **5 templates LaTeX**, **10 NBRs ABNT documentadas** e **5 scripts Python**, todos focados em pesquisa acadêmica brasileira.

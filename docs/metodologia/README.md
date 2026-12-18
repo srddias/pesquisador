@@ -10,6 +10,7 @@
 | **Tipos de pesquisa** (4 eixos: natureza, abordagem, objetivos, procedimentos) | [`tipos-pesquisa.md`](../../skills/pesquisador-br/references/metodologia/tipos-pesquisa.md) |
 | **PRISMA-PT 2020** — Revisão sistemática | [`prisma-pt.md`](../../skills/pesquisador-br/references/metodologia/prisma-pt.md) |
 | **Análise de Conteúdo (Bardin)** | [`analise-conteudo-bardin.md`](../../skills/pesquisador-br/references/metodologia/analise-conteudo-bardin.md) |
+| **Econometria e métodos de Economia Aplicada** (painel, DiD, controle sintético, DEA, séries temporais) | [`econometria-aplicada.md`](../../skills/pesquisador-br/references/metodologia/econometria-aplicada.md) |
 | **Revisão Integrativa (Botelho et al.)** | [`revisao-integrativa-botelho.md`](../../skills/pesquisador-br/references/metodologia/revisao-integrativa-botelho.md) |
 
 ## Pluralidade epistemológica

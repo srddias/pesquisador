@@ -12,6 +12,7 @@
 | **BDTD (IBICT)** | Teses e dissertações BR | [`bdtd.md`](../../skills/pesquisador-br/references/plataformas/bdtd.md) |
 | **Sucupira** | PPGs, Qualis, Documentos de Área | [`sucupira.md`](../../skills/pesquisador-br/references/plataformas/sucupira.md) |
 | **CNPq** | DGP + bolsas + Carlos Chagas | [`cnpq-cv-grupos.md`](../../skills/pesquisador-br/references/plataformas/cnpq-cv-grupos.md) |
+| **Dados econômicos e orçamentários** | IBGE, Ipeadata, BCB, RAIS, SIOP, Tesouro, INEP | [`dados-economicos-br.md`](../../skills/pesquisador-br/references/plataformas/dados-economicos-br.md) |
 
 ## Scripts utilitários (em `/scripts`)
 

@@ -10,6 +10,7 @@
 | **Educação** | [`educacao.md`](../../skills/pesquisador-br/references/revistas/educacao.md) | Cadernos de Pesquisa, RBE, Educação & Sociedade |
 | **Saúde Coletiva** | [`saude-coletiva.md`](../../skills/pesquisador-br/references/revistas/saude-coletiva.md) | CSP, RSP, C&SC |
 | **Administração** | [`administracao.md`](../../skills/pesquisador-br/references/revistas/administracao.md) | RAE, RAC, RAUSP, BAR |
+| **Economia** | [`economia.md`](../../skills/pesquisador-br/references/revistas/economia.md) | RBE, EconomiA, PPE, Estudos Econômicos, ANPEC |
 | **Engenharias** | [`engenharias.md`](../../skills/pesquisador-br/references/revistas/engenharias.md) | Pesquisa Operacional, Gestão & Produção, IEEE |
 | **Direito** | [`direito.md`](../../skills/pesquisador-br/references/revistas/direito.md) | Direito GV, RDA, CONPEDI |
 | **Letras / Linguística** | [`letras-linguistica.md`](../../skills/pesquisador-br/references/revistas/letras-linguistica.md) | DELTA, RBLA, ANPOLL |
@@ -33,7 +34,6 @@ Quando o usuário diz "quero publicar um artigo na minha área", a skill:
 - História
 - Geografia
 - Filosofia / Teologia
-- Economia
 - Ciência Política / Relações Internacionais
 - Comunicação e Informação
 - Artes
